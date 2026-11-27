@@ -458,3 +458,57 @@ Para a tela mostrar os dados, a API precisa estar de pe, com a porta 3000 em Pub
     sudo service mariadb start
     cd api-node
     node server.js
+
+### Aula 28: rotas, login e cadastro
+
+O front tem dois enderecos: `/` (o Portfolio) e `/gestao` (a area de gestao). Quem troca a tela e o React Router.
+...
+    cd api-node
+    node criar-usuario.js email senha
+
+## Como rodar o projeto completo
+
+Para rodar o projeto completo (Banco + API Node + Front React), siga os passos na ordem:
+
+1. Suba o MariaDB e crie as tabelas (se ainda não fez):
+   sudo service mariadb start
+   mariadb -u root -p < sql/setup.sql
+   sudo mariadb dwii_db < sql/usuarios.sql
+
+2. Crie o usuário do login:
+   cd api-node
+   npm install
+   node criar-usuario.js seuemail@exemplo.com <senha>
+
+3. Suba a API Node (deixe este terminal aberto):
+   node server.js
+   OBS: Lembre-se de deixar a porta 3000 como Pública no Codespaces.
+
+4. Verifique a URL da API:
+   O endereço público da porta 3000 deve estar salvo no arquivo `portfolio-react/src/api.js`.
+
+5. Suba o Front React (em outro terminal):
+   cd portfolio-react
+   npm install
+   npm run dev
+   Acesse a porta 5173.
+
+## Endereços do Front
+- `/` : Página inicial com Projetos (da API) e Catálogo.
+- `/gestao` : Área restrita com Login, cadastro de projetos e botão Sair.
+- `/qualquer` : Página "Não Encontrada".
+
+## Tabela de Pedidos à API
+| Tela | O que pede pra API | Precisa de Token? |
+| Início | Buscar os projetos (`GET /api/projetos`) | Não |
+| Início | Buscar o catálogo (`GET /api/tecnologias`) | Não |
+| Gestão | Fazer login (`POST /api/login`) | Não |
+| Gestão | Cadastrar projeto (`POST /api/projetos`) | Sim |
+| Gestão | Excluir projeto (`DELETE /api/projetos/:id`) | Sim |
+
+## O que este front ainda não faz
+1. Não tem como editar os projetos: Na tela de gestão, eu consigo cadastrar e excluir, mas se eu quiser mudar o nome de um projeto, eu tenho que apagar ele e criar de novo. Faltou fazer o botão de editar que puxa os dados pro formulário e manda o `PUT`.
+2. Não avisa se o token vencer: O token do login dura um dia. Se ele vencer, a tela de gestão continua aberta, mas quando eu tento cadastrar ou excluir, a API dá erro. Ainda não fiz um código que apaga o token sozinho e joga a pessoa de volta pro login.
+
+## Declaração de uso de IA
+Usei Inteligência Artificial para auxiliar na correção de erros de sintaxe (como tags JSX e fechamento de chaves) e na formatação e organização deste README.
