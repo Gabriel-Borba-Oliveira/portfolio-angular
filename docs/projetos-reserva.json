@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nome": "Portfolio Pessoal",
+    "descricao": "Site de portfolio responsivo com PHP, PDO e MariaDB, painel admin e login.",
+    "tecnologias": "PHP, MariaDB, CSS, Git",
+    "link_github": "https://github.com/usuario/portfolio",
+    "ano": 2026
+  },
+  {
+    "id": 5,
+    "nome": "API de Clima",
+    "descricao": "Microsservico que consome uma API publica e devolve a previsao em JSON.",
+    "tecnologias": "PHP, REST",
+    "link_github": "https://github.com/usuario/clima",
+    "ano": 2026
+  },
+  {
+    "id": 28,
+    "nome": "Aplicativo Interativo em Realidade Aumentada",
+    "descricao": "Jogo que funciona em realidade aumentada com a câmera do celular.",
+    "tecnologias": "Kotlin, Java Script",
+    "link_github": "",
+    "ano": 2026
+  },
+  {
+    "id": 2,
+    "nome": "Sistema de Biblioteca",
+    "descricao": "CRUD de acervo e emprestimos, com busca e relatorios.",
+    "tecnologias": "PHP, MariaDB, Bootstrap",
+    "link_github": "https://github.com/usuario/biblioteca",
+    "ano": 2025
+  },
+  {
+    "id": 3,
+    "nome": "App de Tarefas",
+    "descricao": "Lista de tarefas com categorias, prazos e filtro por status.",
+    "tecnologias": "JavaScript, HTML, CSS",
+    "link_github": "https://github.com/usuario/tarefas",
+    "ano": 2025
+  },
+  {
+    "id": 14,
+    "nome": "Calculadora de IMC",
+    "descricao": "Aplicação web que calcula o Índice de Massa Corporal com base no peso e altura, exibindo a classificação, abaixo do peso, normal, sobrepeso, etc.",
+    "tecnologias": "HTML, CSS, JavaScript",
+    "link_github": "",
+    "ano": 2025
+  },
+  {
+    "id": 4,
+    "nome": "Loja Virtual (prototipo)",
+    "descricao": "Catalogo de produtos com carrinho e checkout simulado.",
+    "tecnologias": "PHP, MariaDB, JavaScript",
+    "link_github": "https://github.com/usuario/loja",
+    "ano": 2024
+  },
+  {
+    "id": 29,
+    "nome": "Calculadora de aritmética básica",
+    "descricao": "Uma calculadora com as 4 operações básicas",
+    "tecnologias": "Python",
+    "link_github": "",
+    "ano": 2024
+  }
+] 

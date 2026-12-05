@@ -1,5 +1,5 @@
 
 
-const API = 'https://literate-space-couscous-jj6gqgw7vgvrf5pvx-3000.app.github.dev';
+const API = import.meta.env.VITE_API_URL;
 
 export default API;

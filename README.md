@@ -531,3 +531,10 @@ Para publicar de novo depois de mudar o front:
 ​
 Antes de mostrar o site para alguem: abrir o Codespace, subir o banco e a API, e por a porta 3000 em Public
 (ela volta para Private quando o Codespace reinicia).
+
+Com a API e sem a API: 
+
+| Tela | Com a API ligada | Com a API desligada |
+| Início (Projetos) | Mostra os projetos vindos do banco de dados. | Mostra os projetos salvos na cópia de reserva (JSON) e avisa na tela. |
+| Início (Catálogo) | Mostra as tecnologias do banco. | Mostra a mensagem de erro "Não deu para carregar o catálogo". |
+| Gestão | Lista, cadastra e exclui projetos. | O login avisa que não deu para conectar com a API. |
